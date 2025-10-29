@@ -51,7 +51,7 @@ app.post("/register/registerUser", async (req, res) => {
       event.eventName,
       event.teamSize,
       event.captain ? "Yes" : "No",
-      event.captainName,
+      event.teamName,
       event.teamMembers.join(", "),
       new Date().toLocaleString(),
     ]);
